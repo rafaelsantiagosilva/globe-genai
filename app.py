@@ -132,3 +132,14 @@ if selected_institution is not None:
         selected_institution,
         df_researchers
     )
+
+st.markdown("""
+    <div style="
+        text-align: center;
+        color: gray;
+        font-size: 12px;
+        margin-top: -10px;
+    ">
+        Page by Felipe Araújo, Julia Christina, Rafael Santiago e Mariana Nogueira.
+    </div>
+""", unsafe_allow_html=True)
