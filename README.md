@@ -133,8 +133,8 @@ The full list of pinned dependencies is in [`requirements.txt`](requirements.txt
 ### 2. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd <repository-directory>
+git clone https://github.com/rafaelsantiagosilva/globe-genai.git
+cd globe-genai
 ```
 
 ### 3. Create and activate a virtual environment
@@ -254,10 +254,10 @@ The `fill` values stored in `data/geo/continents.geojson` are only used as a fal
 
 ## 👥 Contributors
 
-- Felipe
-- Julia
-- Mariana
-- Rafael
+- Felipe Silva Araújo
+- Júlia Christina Fraga de Brito
+- Mariana Nogueira Neves
+- Rafael Santiago da Silva
 
 ---
 
